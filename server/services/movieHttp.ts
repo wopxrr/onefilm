@@ -1,5 +1,5 @@
 import type { MovieFilterParams } from '../../src/types/movie';
-import { TmdbConfigError, TmdbTimeoutError } from './tmdb';
+import { TmdbConfigError, TmdbTimeoutError } from './tmdb.js';
 
 export function parseNumberList(raw: unknown): number[] | undefined {
   if (typeof raw !== 'string' || !raw.trim()) return undefined;

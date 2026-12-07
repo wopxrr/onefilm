@@ -3,8 +3,8 @@ import {
   getMovieErrorResponse,
   parseMovieFilters,
   parseOptionalNumber,
-} from '../services/movieHttp';
-import { discoverMovies, getMovieDetails } from '../services/tmdb';
+} from '../services/movieHttp.js';
+import { discoverMovies, getMovieDetails } from '../services/tmdb.js';
 
 export const moviesRouter = Router();
 

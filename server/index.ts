@@ -1,6 +1,6 @@
 import 'dotenv/config';
 import express from 'express';
-import { moviesRouter } from './routes/movies';
+import { moviesRouter } from './routes/movies.js';
 
 const app = express();
 const port = Number(process.env.PORT) || 3001;

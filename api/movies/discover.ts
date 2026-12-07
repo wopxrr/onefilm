@@ -3,8 +3,8 @@ import {
   getMovieErrorResponse,
   parseMovieFilters,
   parseOptionalNumber,
-} from '../../server/services/movieHttp';
-import { discoverMovies } from '../../server/services/tmdb';
+} from '../../server/services/movieHttp.js';
+import { discoverMovies } from '../../server/services/tmdb.js';
 
 export default async function handler(req: Request, res: Response) {
   if (req.method !== 'GET') {

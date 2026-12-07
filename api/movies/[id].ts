@@ -1,6 +1,6 @@
 import type { Request, Response } from 'express';
-import { getMovieErrorResponse } from '../../server/services/movieHttp';
-import { getMovieDetails } from '../../server/services/tmdb';
+import { getMovieErrorResponse } from '../../server/services/movieHttp.js';
+import { getMovieDetails } from '../../server/services/tmdb.js';
 
 export default async function handler(req: Request, res: Response) {
   if (req.method !== 'GET') {
