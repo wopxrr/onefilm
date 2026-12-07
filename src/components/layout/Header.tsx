@@ -19,10 +19,11 @@ export function Header({ currentView, onNavigate }: HeaderProps) {
       <button
         type="button"
         onClick={() => onNavigate('home')}
-        className="text-sm font-semibold tracking-[0.28em] uppercase text-cinema-gold hover:text-cinema-gold-hover transition-colors cursor-pointer"
+        className="inline-flex items-center gap-2.5 text-sm font-semibold tracking-[0.28em] uppercase text-cinema-gold hover:text-cinema-gold-hover transition-colors cursor-pointer"
         aria-label="ONEFILM Home"
       >
-        ONEFILM
+        <img src="/favicon.svg" alt="" className="w-5 h-5" />
+        <span>ONEFILM</span>
       </button>
 
       <nav className="flex items-center gap-2" aria-label="Primary navigation">
