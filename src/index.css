@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cinema-bg: #0e0e10;
+  --color-cinema-surface: #16161a;
+  --color-cinema-border: #26262c;
+  --color-cinema-text: #f5f2eb;
+  --color-cinema-muted: #9b978f;
+  --color-cinema-gold: #d4af37;
+  --color-cinema-gold-hover: #e2c04d;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-cinema-bg);
+    color: var(--color-cinema-text);
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-cinema-gold);
+    outline-offset: 2px;
+  }
+}
